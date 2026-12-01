@@ -1,0 +1,26 @@
+{
+  "name": "Калькулятор ХЕ и Калорий — Tech chebur shop Solutions",
+  "short_name": "ХЕ Калькулятор",
+  "description": "Расчёт хлебных единиц (ХЕ) и углеводов с переходом на базу продуктов calories.chebur.shop. Русский, английский и украинский языки, тёмная и светлая темы.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b1120",
+  "theme_color": "#06b6d4",
+  "lang": "ru",
+  "categories": ["health", "medical", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
