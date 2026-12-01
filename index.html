@@ -67,7 +67,7 @@
             background: var(--banner-grad);
             border: 1px solid rgba(6, 182, 212, 0.4);
             border-radius: 16px;
-            padding: 20px 24px;
+            padding: 22px 24px;
             margin-bottom: 24px;
             text-align: center;
             position: relative;
@@ -107,8 +107,16 @@
         .top-banner h1 {
             font-size: 1.75rem;
             color: #ffffff;
-            margin-bottom: 6px;
+            margin-bottom: 12px;
             letter-spacing: 0.3px;
+        }
+
+        .banner-links {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
         }
 
         .brand-link {
@@ -118,16 +126,42 @@
             color: #38bdf8;
             text-decoration: none;
             font-weight: 600;
-            font-size: 1rem;
-            padding: 4px 12px;
-            border-radius: 8px;
+            font-size: 0.95rem;
+            padding: 6px 14px;
+            border-radius: 10px;
+            background: rgba(15, 23, 42, 0.55);
+            border: 1px solid rgba(56, 189, 248, 0.35);
             transition: all 0.2s;
         }
 
         .brand-link:hover {
             color: #f472b6;
-            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(244, 114, 182, 0.6);
+            background: rgba(255, 255, 255, 0.08);
             text-shadow: 0 0 10px rgba(244, 114, 182, 0.6);
+            transform: translateY(-1px);
+        }
+
+        .catalog-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            padding: 6px 16px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.25), rgba(6, 182, 212, 0.25));
+            border: 1px solid rgba(52, 211, 153, 0.5);
+            transition: all 0.2s;
+        }
+
+        .catalog-link:hover {
+            border-color: #34d399;
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.4), rgba(6, 182, 212, 0.4));
+            box-shadow: 0 0 14px rgba(52, 211, 153, 0.35);
+            transform: translateY(-1px);
         }
 
         /* Панель управления (Язык + Тема) */
@@ -395,9 +429,14 @@
         <header class="top-banner">
             <div class="banner-badge">Diabet Diary Smart Tool</div>
             <h1 id="mainTitle">Калькулятор Хлебных Единиц (ХЕ)</h1>
-            <a href="https://tech.chebur.shop" target="_blank" rel="noopener noreferrer" class="brand-link">
-                ⚡ Tech chebur shop Solutions ↗
-            </a>
+            <div class="banner-links">
+                <a href="https://tech.chebur.shop" target="_blank" rel="noopener noreferrer" class="brand-link">
+                    ⚡ Tech chebur shop Solutions ↗
+                </a>
+                <a href="https://calories.chebur.shop/" target="_blank" rel="noopener noreferrer" class="catalog-link" id="catalogLink">
+                    🥗 Список продуктов и калорий ↗
+                </a>
+            </div>
         </header>
 
         <!-- Настройки -->
@@ -475,6 +514,7 @@
             ru: {
                 pageTitle: "Калькулятор ХЕ | Tech chebur shop Solutions",
                 mainTitle: "Калькулятор Хлебных Единиц (ХЕ)",
+                catalogLink: "🥗 Список продуктов и калорий ↗",
                 themeLight: "Светлая тема",
                 themeDark: "Тёмная тема",
                 xeLabel: "Сколько граммов углеводов в 1 ХЕ:",
@@ -486,7 +526,7 @@
                 customNamePlaceholder: "Название продукта",
                 customCarbsPlaceholder: "Углеводов на 100 г",
                 addCustomBtn: "Добавить в список",
-                portionTitle: "Текущая порция",
+                portionTitle: "Текущая порция (пример)",
                 thProduct: "Продукт",
                 thWeight: "Вес (г)",
                 thCarbs: "Углеводы (г)",
@@ -509,6 +549,7 @@
             en: {
                 pageTitle: "Carb Units (BU) Calculator | Tech chebur shop Solutions",
                 mainTitle: "Bread Units (BU) Calculator",
+                catalogLink: "🥗 Food & Calories List ↗",
                 themeLight: "Light Mode",
                 themeDark: "Dark Mode",
                 xeLabel: "Grams of carbs per 1 BU:",
@@ -520,7 +561,7 @@
                 customNamePlaceholder: "Product name",
                 customCarbsPlaceholder: "Carbs per 100g",
                 addCustomBtn: "Add to list",
-                portionTitle: "Current Meal Portion",
+                portionTitle: "Current Meal Portion (sample)",
                 thProduct: "Product",
                 thWeight: "Weight (g)",
                 thCarbs: "Carbs (g)",
@@ -543,6 +584,7 @@
             uk: {
                 pageTitle: "Калькулятор ХО | Tech chebur shop Solutions",
                 mainTitle: "Калькулятор Хлібних Одиниць (ХО)",
+                catalogLink: "🥗 Список продуктів і калорій ↗",
                 themeLight: "Світла тема",
                 themeDark: "Темна тема",
                 xeLabel: "Скільки грамів вуглеводів в 1 ХО:",
@@ -554,7 +596,7 @@
                 customNamePlaceholder: "Назва продукту",
                 customCarbsPlaceholder: "Вуглеводів на 100 г",
                 addCustomBtn: "Додати у список",
-                portionTitle: "Поточна порція",
+                portionTitle: "Поточна порція (приклад)",
                 thProduct: "Продукт",
                 thWeight: "Вага (г)",
                 thCarbs: "Вуглеводи (г)",
@@ -593,7 +635,24 @@
             { names: { ru: "Макароны варёные", en: "Boiled pasta", uk: "Макарони варені" }, carbs: 25 }
         ];
 
-        let cart = [];
+        // Пример набора продуктов в порции при первом открытии
+        let cart = [
+            {
+                productObj: defaultProducts[0], // Хлеб ржаной
+                weight: 40,
+                carbs: (defaultProducts[0].carbs * 40) / 100
+            },
+            {
+                productObj: defaultProducts[11], // Гречка варёная
+                weight: 150,
+                carbs: (defaultProducts[11].carbs * 150) / 100
+            },
+            {
+                productObj: defaultProducts[7], // Яблоко
+                weight: 120,
+                carbs: (defaultProducts[7].carbs * 120) / 100
+            }
+        ];
 
         function toggleTheme() {
             isDark = !isDark;
@@ -614,6 +673,7 @@
 
             document.title = t.pageTitle;
             document.getElementById('mainTitle').innerText = t.mainTitle;
+            document.getElementById('catalogLink').innerText = t.catalogLink;
             document.getElementById('xeLabel').innerText = t.xeLabel;
             document.getElementById('opt10').innerText = t.opt10;
             document.getElementById('opt12').innerText = t.opt12;
